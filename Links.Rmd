@@ -1,0 +1,21 @@
+---
+title: "Referencias"
+output: html_document
+---
+<br>
+
+### Referencias bibliográficas
+
+* Próximamente
+
+<br>
+
+### Datos
+
+* Próximamente
+
+<br>
+
+### Lecturas recomendadas
+
+* Próximamente

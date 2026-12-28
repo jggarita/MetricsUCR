@@ -1,0 +1,47 @@
+---
+title: "Materiales"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    collapsed: false
+    number_sections: false
+    toc_depth: 3
+---
+
+<style type="text/css">
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 24px;
+}
+p, li {
+  font-size: 16px;
+}
+</style>
+
+Acá puede encontrar los materiales del curso.
+<br>
+
+# Programa (Syllabus)
+
+Próximamente
+
+<br>
+
+## Tema 1
+
+* Próximamente
+
+<br>
+
+## Tema 2
+
+* Próximamente
+
+<br>
+
+## Tema 3
+
+* Próximamente

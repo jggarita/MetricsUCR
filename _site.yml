@@ -1,0 +1,13 @@
+name: "MetricsUCR"
+navbar:
+  title: "MetricsUCR"
+  left:
+    - text: "Inicio"
+      href: index.html
+    - text: "Materiales"
+      href: Journal.html
+    - text: "Referencias"
+      href: Links.html
+output_dir: "docs"
+exclude: ["README.md"]
+include: [".nojekyll"]

@@ -1,0 +1,63 @@
+---
+title: "Tópicos Avanzados de Econometría"
+output: html_document
+---
+
+<style type="text/css">
+.title {
+  display: none;
+}
+
+#getting-started img {
+  margin-right: 10px;
+}
+
+/* Increase font size for headings and body text */
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 24px;
+}
+p, li {
+  font-size: 16px;
+}
+</style>
+
+<div class="row" style="padding-top: 30px;">
+<div class="col-sm-6">
+
+
+# **Tópicos Avanzados de Econometría**
+<br>
+
+Les doy la bienvenida a este sitio. Acá encontrarán avisos, material y referencias importantes para el desarrollo del curso. También voy a incluir material en Mediación Virtual según sea necesario. 
+
+<br>
+
+### Detalles del curso
+* Prof. Jonathan Garita, Ph.D.
+* Correo del curso: Por definir
+* Asistente: Por definir
+* **Hora de clase:** Por definir
+* **Laboratorio:** Por definir
+* **Horas de consulta**: Por definir
+
+### Evaluación:
+
+Por definir
+
+### Avisos importantes
+
+* Próximamente
+
+</div>  
+<div class="col-sm-6">
+
+
+<a href = "https://sites.google.com/site/matthiaskehrig/hermes">
+![](images/hermes.jpg)
+</a>
+
+</div>
+</div>
